@@ -1,0 +1,7 @@
+opencv-python-headless
+numpy
+regex
+Pillow
+fonttools
+tqdm
+wcwidth
