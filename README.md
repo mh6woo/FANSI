@@ -104,7 +104,7 @@ Glyph templates are generated dynamically from the selected font. Identical mask
 
 ## Comparison
 
-Both outputs below use the same character grid dimensions.
+Both outputs below use the same character grid dimensions. The first is traditional Pixel Art and the other uses the FANSI algorithm.
 
 ![Pixel art and FANSI comparison](examples/comparison.png)
 
