@@ -269,6 +269,22 @@ def resolve_font_path(name):
         if target in normalized:
             return path
 
+    # Linux Fontconfig fallback
+    if platform.system() == "Linux" and shutil.which("fc-match"):
+        try:
+            result = subprocess.check_output(
+                ["fc-match", "-f", "%{file}", name],
+                text=True,
+                timeout=5
+            ).strip()
+
+            path = Path(result)
+
+            if path.is_file():
+                return path.resolve()
+
+        except (OSError, subprocess.SubprocessError):
+            pass
     return None
 
 
