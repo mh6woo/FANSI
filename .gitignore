@@ -7,7 +7,6 @@ __pycache__/
 *.ansi
 output.txt
 output.png
-comparison.png
 pixel_art.png
 edges.png
 assets/
